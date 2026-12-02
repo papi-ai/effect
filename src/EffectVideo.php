@@ -28,9 +28,9 @@ use Phunkie\Streams\Type\Stream;
 /**
  * Effect/fiber async bridge for video generation.
  *
- * Wraps any {@see VideoProviderInterface} (e.g. Google Veo, OpenAI Sora) in phunkie/effect
- * IO values so long-running video jobs can be described as pure effects, forked into
- * background fibers, and awaited later — no Symfony Messenger or external queue required.
+ * Wraps any {@see VideoProviderInterface} (e.g. Gemini Omni through papi-ai/google) in
+ * phunkie/effect IO values so long-running video jobs can be described as pure effects, forked
+ * into background fibers, and awaited later, with no Symfony Messenger or external queue.
  *
  * The effectful methods return lazy IO values (nothing runs until unsafeRun()/await()).
  * generateVideoAsync() is a convenience that forks generateVideo() into a fiber and hands

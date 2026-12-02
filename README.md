@@ -4,9 +4,9 @@ Effect/fiber async bridge for [PapiAI](https://papi-ai.org), built on
 [`phunkie/effect`](https://packagist.org/packages/phunkie/effect) and
 [`phunkie/streams`](https://packagist.org/packages/phunkie/streams).
 
-Long-running capabilities such as video generation (Google Veo, OpenAI Sora) can take minutes.
-This package lets you describe those jobs as pure `IO` effects, fork them into background fibers,
-and await the result later — **without** Symfony Messenger or any external queue.
+Long-running capabilities such as video generation (Gemini Omni, through `papi-ai/google`) can
+take minutes. This package lets you describe those jobs as pure `IO` effects, fork them into
+background fibers, and await the result later, **without** Symfony Messenger or any external queue.
 
 ## Install
 
@@ -14,8 +14,7 @@ and await the result later — **without** Symfony Messenger or any external que
 composer require papi-ai/effect
 ```
 
-Requires `papi-ai/papi-core` `^0.10` and a video-capable provider (e.g. `papi-ai/google` or
-`papi-ai/openai`).
+Requires a video-capable provider, such as `papi-ai/google`.
 
 ## Usage
 
